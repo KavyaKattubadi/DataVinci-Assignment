@@ -1,4 +1,4 @@
-# DataVinci Assignment — Full Solution (React + Vite)
+# DataVinci Assignment (React + Vite)
 
 This repo contains:
 
@@ -68,5 +68,3 @@ Key files:
 - [x] Loom outline provided
 
 ---
-
-If your reviewers require absolute pixel parity with a specific Figma, tweak spacing/typography in `:root` tokens or swap in Tailwind without changing component structure.
